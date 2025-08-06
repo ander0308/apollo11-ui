@@ -1,13 +1,17 @@
 {
-  "name": "@apollo11/ui",
-  "private": true,
-  "version": "0.0.1",
-  "type": "module",
+  "name": "apollo11-ui",
+  "private": false,
+  "version": "0.0.3",
+  "files": ["dist"],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "start": "vite",
+    "build:vite": "tsc -b && vite build",
     "start:sb": "storybook dev -p 6006",
-    "build": "tsc -b && vite build",
     "build:sb": "storybook build",
+    "build": "tsup",
     "preview": "vite preview"
   },
   "dependencies": {

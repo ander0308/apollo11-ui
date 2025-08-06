@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "target": "es2023",
+    "esModuleInterop": true,
+    "strict": true,
+    "module": "nodenext",
+    "sourceMap": false,
+    "declaration": true,
+    "lib": [
+      "es2023",
+      "dom",
+      "DOM.Iterable"
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+    }
+  },
+  "include": ["src"],
+}
